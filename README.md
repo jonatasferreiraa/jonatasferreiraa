@@ -12,7 +12,7 @@ Atuo como desenvolvedor front-end e sou apaixonado por criar interfaces modernas
   <a href="https://github.com/jonatasferreiraa?tab=followers"> 
     <img alt="Seguidores" 
       title="Me siga no GitHub" 
-      src="https://custom-icon-badges.demolab.com/github/followers/AnaBeatrizVictorio?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" /> </a>
+      src="https://custom-icon-badges.demolab.com/github/followers/jonatasferreiraa?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" /> </a>
 </p>
 
 
