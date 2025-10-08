@@ -8,7 +8,7 @@ Atuo como desenvolvedor front-end e sou apaixonado por criar interfaces modernas
 <p align="left">
   <a href="https://github.com/jonatasferreiraa?tab=repositories&sort=stargazers">
     <img alt="Total de estrelas" title="Total de estrelas GitHub"
-      src="https://custom-icon-badges.demolab.com/github/stars/AnaBeatrizVictorio?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas" /> </a>
+      src="https://custom-icon-badges.demolab.com/github/stars/jonatasferreiraa?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas" /> </a>
   <a href="https://github.com/jonatasferreiraa?tab=followers"> 
     <img alt="Seguidores" 
       title="Me siga no GitHub" 
