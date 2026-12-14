@@ -24,9 +24,3 @@ Busco uma oportunidade júnior, para aplicar minha base de programação e evolu
 - Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio de Sá (2021–2023)
 - Rocketseat — Lógica de Programação: curso de extensão concluído em 2026 (30h, com certificado)
 - Rocketseat — Trilha Full-Stack: módulos iniciais concluídos, com início em out/2025
-
-## Projetos em destaque
-
-- [Organizador de Medições em Python](https://github.com/jonatasferreiraa/organizador-medicoes-python) — projeto de estudo que lê medições de um arquivo CSV, agrupa por tipo de serviço e gera um resumo com totais. Prática de funções, listas, dicionários e condicionais em Python.
-- [Numbers](https://github.com/jonatasferreiraa/Numbers-sorteador) — desafio da Rocketseat praticando DOM, laços de repetição, condicionais, eventos, funções e arrays em JavaScript.
-- [Lista de Compras](https://github.com/jonatasferreiraa/Lista-de-compras) — aplicação de lista de compras para treino de manipulação de dados e DOM em JavaScript.
