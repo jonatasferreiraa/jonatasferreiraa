@@ -4,9 +4,9 @@
 
 Sou formado em Análise e Desenvolvimento de Sistemas pela Estácio de Sá e atuo com desenvolvimento web, criando sites e interfaces responsivas para clientes reais.
 
-Concluí em 2026 a formação em Lógica de Programação pela Rocketseat (30h, com certificado), com exercícios em código Python, com interesse em evoluir em front-end e back-end.
+Concluí em 2026 a formação em Lógica de Programação
 
-Busco uma oportunidade júnior ou de formação em front-end ou back-end, para aplicar minha base de programação e evoluir com acompanhamento da equipe.
+Busco uma oportunidade júnior, para aplicar minha base de programação e evoluir com acompanhamento da equipe.
 
 📍 Natural de Juiz de Fora-MG · Residente em São José dos Campos-SP
 
