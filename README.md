@@ -1,68 +1,32 @@
-## 👩🏻‍💻 Jonatas Ferreira
+# Jonatas Ferreira
 
-**`Desenvolvedor Front-end`**
+**Desenvolvedor Júnior | Análise e Desenvolvimento de Sistemas**
 
-Muito prazer, Sou Jonatas Ferreira, tenho 25 anos e sou formado em Análise e Desenvolvimento de Sistemas pela Faculdade Estácio de Sá.
-Atuo como desenvolvedor front-end e sou apaixonado por criar interfaces modernas, intuitivas e que proporcionem a melhor experiência para o usuário. Gosto de unir tecnologia e design para transformar ideias em soluções funcionais e visualmente agradáveis.
+Sou formado em Análise e Desenvolvimento de Sistemas pela Estácio de Sá e atuo com desenvolvimento web, criando sites e interfaces responsivas para clientes reais.
 
-<p align="left">
-  <a href="https://github.com/jonatasferreiraa?tab=repositories&sort=stargazers">
-    <img alt="Total de estrelas" title="Total de estrelas GitHub"
-      src="https://custom-icon-badges.demolab.com/github/stars/jonatasferreiraa?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas" /> </a>
-  <a href="https://github.com/jonatasferreiraa?tab=followers"> 
-    <img alt="Seguidores" 
-      title="Me siga no GitHub" 
-      src="https://custom-icon-badges.demolab.com/github/followers/jonatasferreiraa?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" /> </a>
-</p>
+Concluí em 2026 a formação em Lógica de Programação pela Rocketseat (30h, com certificado), com exercícios em código Python, com interesse em evoluir em front-end e back-end.
 
+Busco uma oportunidade júnior ou de formação em front-end ou back-end, para aplicar minha base de programação e evoluir com acompanhamento da equipe.
 
----
+📍 Natural de Juiz de Fora-MG · Residente em São José dos Campos-SP
 
-### 🤖 Linguagens e Tecnologias
+## Tecnologias e ferramentas
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<br/>
-<br/>
-### 📊 Estatísticas
+- **Lógica de programação e Python:** variáveis, tipos de dados, condicionais, estruturas de repetição, arrays, funções e depuração (formação concluída)
+- **JavaScript:** fundamentos — funções, arrays, objetos, condicionais, eventos e manipulação do DOM
+- **HTML e CSS:** interfaces responsivas
+- **Git e GitHub:** versionamento de código
+- **Microsoft Office:** Excel (lançamento de medições de serviços de saneamento, com registro e organização de dados) e Word
+- **WordPress (Elementor, JetEngine e JetFormBuilder):** desenvolvimento de sites para clientes
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=jonatasferreiraa&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+## Formação e cursos
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=jonatasferreiraa&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio de Sá (2021–2023)
+- Rocketseat — Lógica de Programação: curso de extensão concluído em 2026 (30h, com certificado)
+- Rocketseat — Trilha Full-Stack: módulos iniciais concluídos, com início em out/2025
 
-</p>
+## Projetos em destaque
 
+- [Organizador de Medições em Python](https://github.com/jonatasferreiraa/organizador-medicoes-python) — projeto de estudo que lê medições de um arquivo CSV, agrupa por tipo de serviço e gera um resumo com totais. Prática de funções, listas, dicionários e condicionais em Python.
+- [Numbers](https://github.com/jonatasferreiraa/Numbers-sorteador) — desafio da Rocketseat praticando DOM, laços de repetição, condicionais, eventos, funções e arrays em JavaScript.
+- [Lista de Compras](https://github.com/jonatasferreiraa/Lista-de-compras) — aplicação de lista de compras para treino de manipulação de dados e DOM em JavaScript.
